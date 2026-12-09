@@ -1,5 +1,20 @@
 # 卖家精灵市场研究与BI
 
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `sellersprite-bi-market-research`
+
+面向 Amazon 分析师：比直接累加关键词导出多做相关性筛选、父 ASIN 去重及同口径期间核对。
+
+**案例结果及限制.** 美国 AI Voice Recorder 历史案例：相关性规则与父 ASIN 去重形成看板；完整月为 2026-08，属第三方估算，不是当前市场事实。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill/blob/main/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 按用户明确指定的语言输出，否则跟随请求语言。保留命令、技能 ID、JSON 键、枚举值、单位和来源原文；翻译与原文分开，不通过语言推定国家、币种或司法辖区。先读取完整规范中与任务相关的详细引用，执行原有校验和授权要求。

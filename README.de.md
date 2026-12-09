@@ -1,5 +1,20 @@
 # SellerSprite-Marktforschung und BI
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `sellersprite-bi-market-research`
+
+Für Amazon-Analysten: Vor dem Summieren von Keyword-Exporten werden Relevanz, Parent-ASIN-Dubletten und Zeiträume geprüft.
+
+**Fallergebnis und Grenzen.** Historischer US-Fall AI Voice Recorder: Relevanzfilter und Parent-ASIN-Bereinigung ergeben ein Dashboard. Vollmonat 2026-08; Drittanbieterschätzungen, keine aktuellen Marktwerte.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill/blob/main/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.

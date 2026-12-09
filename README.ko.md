@@ -1,5 +1,20 @@
 # SellerSprite 시장 조사와 BI
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `sellersprite-bi-market-research`
+
+Amazon 분석가를 위해 키워드 자료를 합산하기 전에 관련성, 부모 ASIN 중복, 동일 기간을 확인합니다.
+
+**사례 결과와 제한.** 미국 AI Voice Recorder 과거 사례: 관련성·부모 ASIN 중복 정리 후 대시보드. 마지막 완전월은 2026-08이며 제3자 추정치로 현재 시장값이 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill/blob/main/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.

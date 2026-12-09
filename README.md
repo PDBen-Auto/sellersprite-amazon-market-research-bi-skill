@@ -1,4 +1,19 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `sellersprite-bi-market-research`
+
+For Amazon analysts: filter relevance, deduplicate parent ASINs and align periods before aggregation, beyond summing keyword exports.
+
+**Worked result and limits.** Historical US AI Voice Recorder case: relevance rules and parent-ASIN deduplication lead to a dashboard; last full month is 2026-08, using third-party estimates, not current market facts.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill/blob/main/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### Complete specification

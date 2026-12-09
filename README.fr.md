@@ -1,5 +1,20 @@
 # Recherche marché SellerSprite et BI
 
+<!-- product-guide:20261209:start -->
+
+## Choisir ce workflow
+
+### `sellersprite-bi-market-research`
+
+Pour les analystes Amazon : filtrer la pertinence, dédupliquer les ASIN parents et aligner les périodes avant toute somme.
+
+**Résultat du cas et limites.** Cas historique américain AI Voice Recorder : filtrage et déduplication vers un tableau de bord. Mois complet 2026-08 ; estimations tierces, pas de chiffres actuels.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill/blob/main/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Utiliser la langue explicitement demandée, sinon celle de la demande. Conserver les commandes, identifiants de Skill, clés JSON, valeurs d’énumération, unités et citations originales. Distinguer traduction et original. Ne déduire ni pays, ni devise, ni juridiction de la langue. Lire les références détaillées utiles et maintenir tous les contrôles et autorisations existants.
