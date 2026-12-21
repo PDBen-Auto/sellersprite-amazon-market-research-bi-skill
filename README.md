@@ -340,3 +340,16 @@ This project is not affiliated with SellerSprite or Amazon. SellerSprite estimat
 - [Amazon Review Intelligence](https://github.com/PDBen-Auto/amazon-review-intelligence-skill) — written-review collection, evidence delivery, and VOC analysis.
 - [Design Patent Search And Design Around](https://github.com/PDBen-Auto/design-patent-design-around-skill) — design-rights pre-screening and structurally distinct redesign planning.
 - [Amazon Product Decision Gateway](https://github.com/PDBen-Auto/amazon-product-decision-suite) — cross-functional product validation and Go/No-Go handoff.
+
+
+## Product fit
+
+**Target users**  Amazon analysts defining a reviewable market boundary.
+
+**Why choose this workflow**  Choose this when relevance filtering, parent-ASIN deduplication and period alignment matter before aggregation.
+
+**Inputs**  SellerSprite exports, keyword sets, competitor ASINs and period definitions. Outputs auditable filters, deduplicated data and BI views.
+
+**Case**  [Open the verified public case](https://pdben-auto.github.io/skillhub-cases/sellersprite-bi-market-research/en.html)
+
+**Boundaries**  Third-party estimates and account permissions affect the result. It does not imply current market truth.
